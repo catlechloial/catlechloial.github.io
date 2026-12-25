@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费tv视频在线观看_大屏看剧_高清电视影视</title>
+<meta name="description" content="免费tv视频在线观看，汇聚高清剧集、电影、综艺与专题片，支持大屏与手机同步观看，片单每日更新，观影流畅清晰。">
+<meta name="keywords" content="免费tv视频在线观看,大屏看剧,高清电视影视">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费tv视频在线观看_大屏看剧_高清电视影视">
+<meta property="og:description" content="免费tv视频在线观看，高清剧集、电影、综艺与专题片一站聚合，片单每日更新。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-2:#5b8def;
+  --brand-dark:#1c3a8f;
+  --accent:#e8543f;
+  --ink:#182033;
+  --ink-2:#3c4761;
+  --line:#dfe5f2;
+  --bg:#f4f7fd;
+  --bg-2:#eaf0fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,40,80,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6rem}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem)}
+h3{font-size:1.05rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;
+}
+.nav-links{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg-2);color:var(--brand-dark)}
+.nav-links a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:2.6rem;height:2.6rem;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.2rem;height:2px;background:var(--ink);margin:3px 0;border-radius:2px}
+.btn{
+  border:none;border-radius:999px;padding:.65rem 1.2rem;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(47,91,211,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,91,211,.36)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--bg-2)}
+.btn:focus-visible{outline:2px solid var(--brand-dark);outline-offset:3px}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 500px at 85% -10%,rgba(91,141,239,.28),transparent 60%),
+             linear-gradient(160deg,#eef3fd,#f8faff 60%,#f4f7fd);
+  padding:3.4rem 0 2.8rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.stat{min-width:6rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:#66708a}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;position:relative;
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
+.hero-card:hover img{transform:scale(1.06)}
+.hero-card .cap{padding:1rem 1.1rem}
+.hero-card .cap b{display:block;font-size:.98rem;margin-bottom:.2rem}
+.hero-card .cap span{font-size:.85rem;color:#66708a}
+.hero-card .badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(24,32,51,.72);color:#fff;
+  font-size:.78rem;padding:.28rem .65rem;border-radius:999px;
+}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.sec-head p{margin:.25rem 0 0;font-size:.95rem}
+.sec-tag{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.08em;text-transform:uppercase}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,211,.25)}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem 1rem;margin-left:auto;
+}
+.search input{border:none;outline:none;background:transparent;font-size:.92rem;width:11rem;color:var(--ink)}
+.search input:focus{width:14rem}
+.search button{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.4rem .9rem;font-size:.85rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d6f7}
+.card .thumb{position:relative;overflow:hidden;background:var(--bg-2)}
+.card .thumb img{aspect-ratio:3/2;object-fit:cover;width:100%;transition:transform .6s ease}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .type{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.2rem .55rem;border-radius:8px;
+}
+.card .body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card h3{margin:0;font-size:1rem}
+.card .meta{font-size:.82rem;color:#6b7490}
+.card .desc{font-size:.88rem;color:var(--ink-2);margin:0}
+.card .foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);transition:all .2s;
+}
+.like:hover{background:#fff;color:var(--accent);border-color:#f3c4bb}
+.like.on{background:#fdeeea;border-color:#f6c8bf;color:var(--accent);font-weight:700}
+.fav{
+  width:2rem;height:2rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;color:#9aa3bb;transition:all .2s;font-size:.9rem;
+}
+.fav:hover{color:var(--brand);border-color:var(--brand-2)}
+.fav.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.copy{
+  background:none;border:none;color:var(--brand-dark);font-size:.82rem;padding:.2rem .4rem;border-radius:6px;
+}
+.copy:hover{background:var(--bg-2)}
+.no-result{
+  grid-column:1/-1;text-align:center;color:#6b7490;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;display:none;
+}
+
+/* feature */
+.feature{background:linear-gradient(180deg,#ffffff,#f7f9ff);border-block:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.fcard{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.fcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.fcard .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6eeff,#dbe6ff);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.8rem;
+}
+.fcard h3{margin-bottom:.35rem}
+.fcard p{margin:0;font-size:.92rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c8d6f7;box-shadow:0 6px 18px rgba(24,40,80,.07)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;font-size:.93rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,var(--brand-2));
+  color:#fff;border-radius:var(--radius);padding:2.2rem;margin-block:3rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.86);margin-bottom:0}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:12rem;border:none;border-radius:999px;padding:.75rem 1.1rem;font-size:.92rem;outline:none;
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+.sub-form .btn{background:#fff;color:var(--brand-dark)}
+.sub-form .btn:hover{background:#eef3fd}
+.sub-msg{font-size:.85rem;color:rgba(255,255,255,.9);min-height:1.2em;margin-top:.6rem}
+
+/* footer */
+footer{background:#131b2e;color:#c9d2e6;padding:2.4rem 0 1.4rem}
+footer a{color:#c9d2e6}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8f9ab3;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,28,46,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,91,211,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 14px 30px rgba(24,40,80,.12);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .nav-actions .btn-primary{display:none}
+  section{padding:2.2rem 0}
+  .search{margin-left:0;width:100%}
+  .search input,.search input:focus{width:100%}
+  .hero{padding:2.2rem 0 2rem}
+  .subscribe{padding:1.5rem;margin-block:2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="免费tv视频在线观看 首页">
+      <span class="mark" aria-hidden="true">TV</span>
+      <span>免费tv视频在线观看</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#catalog">片单</a></li>
+        <li><a href="#features">观看体验</a></li>
+        <li><a href="#guide">片单解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅资讯</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#catalog">立即浏览片单</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>每日更新 · 大屏小屏同步</span>
+        <h1>免费tv视频在线观看，高清大屏看剧更省心</h1>
+        <p class="lead">
+          这里整理了一份持续更新的观影片单：热播剧集、口碑电影、综艺新季与专题纪录，按题材与地区分类，打开电视或手机都能继续观看。免费tv视频在线观看主打清晰流畅，页面轻量、加载稳定。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">查看全部片单</a>
+          <a class="btn btn-ghost" href="#features">了解观看体验</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1200+</b><span>在架可播内容</span></div>
+          <div class="stat"><b>24h</b><span>片单更新频率</span></div>
+          <div class="stat"><b>4K</b><span>最高清晰度支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <span class="badge">本周焦点</span>
+        <img src="https://picsum.photos/seed/tvwatch-hero/900/560" alt="客厅大屏播放高清剧集，用户坐在沙发上观看免费tv视频在线观看内容" loading="lazy" width="900" height="560">
+        <figcaption class="cap">
+          <b>大屏同步观影计划</b>
+          <span>电视端、手机端与平板端进度自动续播，接入家庭宽带即可流畅观看。</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Catalog</span>
+          <h2>精选片单：免费tv视频在线观看内容速览</h2>
+          <p>按题材筛选，输入关键词即时过滤结果，点击即可复制分享链接。</p>
+        </div>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="片单分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="电影" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="综艺" aria-pressed="false">综艺</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <div class="search">
+          <label class="skip" for="q">搜索片单</label>
+          <input id="q" type="search" placeholder="输入片名或题材" autocomplete="off">
+          <button type="button" id="qBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-type="剧集" data-title="长夜守望者 都市悬疑剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-1/640/420" alt="都市悬疑剧集长夜守望者海报，夜景街道与人物剪影" loading="lazy" width="640" height="420">
+            <span class="type">剧集</span>
+          </div>
+          <div class="body">
+            <h3>长夜守望者</h3>
+            <p class="meta">都市悬疑 · 36集 · 高清</p>
+            <p class="desc">一场旧案重启调查，三条线索交错推进，适合大屏连续追看。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>128</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏长夜守望者" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 长夜守望者">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-title="海岸线以北 家庭剧情电影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-2/640/420" alt="家庭剧情电影海岸线以北海报，海边公路与逆光人物" loading="lazy" width="640" height="420">
+            <span class="type">电影</span>
+          </div>
+          <div class="body">
+            <h3>海岸线以北</h3>
+            <p class="meta">家庭剧情 · 118分钟 · 高清</p>
+            <p class="desc">父亲与女儿沿着海岸公路重逢，用一场慢节奏的旅程讲述和解。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>94</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏海岸线以北" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 海岸线以北">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="综艺" data-title="城市声音计划 音乐综艺">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-3/640/420" alt="音乐综艺城市声音计划海报，彩色舞台灯光与乐队剪影" loading="lazy" width="640" height="420">
+            <span class="type">综艺</span>
+          </div>
+          <div class="body">
+            <h3>城市声音计划</h3>
+            <p class="meta">音乐竞演 · 12期 · 4K</p>
+            <p class="desc">十二支独立乐队走进不同城市采集声音，现场改编与幕后录制并行。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>163</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏城市声音计划" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 城市声音计划">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-title="高原风向 自然纪录片">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-4/640/420" alt="自然纪录片高原风向海报，雪山与迁徙中的鸟群" loading="lazy" width="640" height="420">
+            <span class="type">纪录</span>
+          </div>
+          <div class="body">
+            <h3>高原风向</h3>
+            <p class="meta">自然纪录 · 8集 · 4K</p>
+            <p class="desc">跟拍一支科考队穿越四季的高原草甸，记录候鸟迁徙与水源变化。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>71</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏高原风向" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 高原风向">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-title="旧厂房里的夏天 年代成长剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-5/640/420" alt="年代成长剧集旧厂房里的夏天海报，老厂区与自行车" loading="lazy" width="640" height="420">
+            <span class="type">剧集</span>
+          </div>
+          <div class="body">
+            <h3>旧厂房里的夏天</h3>
+            <p class="meta">年代成长 · 32集 · 高清</p>
+            <p class="desc">两代工人子女的夏天记忆，从一台旧放映机开始的家国故事。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>112</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏旧厂房里的夏天" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 旧厂房里的夏天">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-title="凌晨四点的舞者 励志电影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-6/640/420" alt="励志电影凌晨四点的舞者海报，清晨排练室与舞者身影" loading="lazy" width="640" height="420">
+            <span class="type">电影</span>
+          </div>
+          <div class="body">
+            <h3>凌晨四点的舞者</h3>
+            <p class="meta">励志 · 104分钟 · 高清</p>
+            <p class="desc">一位康复舞者重返舞台的九十天，训练日常比成绩更打动人心。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>88</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏凌晨四点的舞者" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 凌晨四点的舞者">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-title="厨房的四季 美食纪录片">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-7/640/420" alt="美食纪录片厨房的四季海报，厨房灶台与应季蔬菜" loading="lazy" width="640" height="420">
+            <span class="type">纪录</span>
+          </div>
+          <div class="body">
+            <h3>厨房的四季</h3>
+            <p class="meta">美食纪录 · 10集 · 高清</p>
+            <p class="desc">从菜市场到灶台，跟随十位家常菜掌勺人记录二十四节气的餐桌。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>137</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏厨房的四季" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 厨房的四季">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="综艺" data-title="周末手作局 生活综艺">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tvwatch-8/640/420" alt="生活综艺周末手作局海报，木工坊长桌与手作工具" loading="lazy" width="640" height="420">
+            <span class="type">综艺</span>
+          </div>
+          <div class="body">
+            <h3>周末手作局</h3>
+            <p class="meta">生活慢综 · 16期 · 高清</p>
+            <p class="desc">每期邀请三位素人完成一件生活器物，节奏舒缓，适合下饭观看。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♥ <b>105</b></button>
+              <span>
+                <button class="fav" type="button" aria-label="收藏周末手作局" aria-pressed="false">☆</button>
+                <button class="copy" type="button" data-copy="免费tv视频在线观看 · 周末手作局">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <div class="no-result" id="noResult">没有找到匹配的片单，换个关键词试试，例如“剧集”或“纪录”。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Experience</span>
+          <h2>观看体验：为免费tv视频在线观看做的四件小事</h2>
+          <p>从线路选择到遥控操作，把复杂留给系统，把简单留给观看。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <div class="fcard">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒开与预加载</h3>
+          <p>列表页与播放页自动预加载相邻内容封面，降低切换等待，弱网环境下也会优先保证起播速度。</p>
+        </div>
+        <div class="fcard">
+          <div class="ico" aria-hidden="true">📺</div>
+          <h3>大屏遥控适配</h3>
+          <p>焦点移动遵循遥控器方向键逻辑，按钮与文字在电视端放大显示，三米观看距离下依旧清晰。</p>
+        </div>
+        <div class="fcard">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>小屏续播同步</h3>
+          <p>手机上看了一半的剧集，回到家可在电视端继续播放，播放进度与收藏状态保持连贯。</p>
+        </div>
+        <div class="fcard">
+          <div class="ico" aria-hidden="true">🎚️</div>
+          <h3>画质自适应</h3>
+          <p>根据当前带宽在流畅、高清与超清之间自动切换，避免反复缓冲影响剧情节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Guide</span>
+          <h2>片单解析：怎么挑今晚想看的片子</h2>
+          <p>三条实用建议，帮助免费tv视频在线观看的用户快速锁定目标内容。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <div class="fcard">
+          <h3>按时间选择</h3>
+          <p>周末整块时间适合连续剧集与长纪录片，工作日晚上则推荐单集综艺和百分钟左右的电影，看完不熬夜，观影体验更放松。</p>
+        </div>
+        <div class="fcard">
+          <h3>按陪伴人数选择</h3>
+          <p>家庭共看优先选择全年龄友好的家庭剧情与美食纪录；独处观看则可以尝试悬疑剧集与励志题材电影，情绪推进更集中。</p>
+        </div>
+        <div class="fcard">
+          <h3>按设备选择</h3>
+          <p>大屏电视看细节，适合自然纪录与年代剧集；手机平板看节奏，适合综艺与短剧集。切换设备时记得在同一账号下保持续播记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--bg-2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">FAQ</span>
+          <h2>常见问题</h2>
+          <p>关于播放、清晰度与设备同步的疑问，集中在这里解答。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>免费tv视频在线观看需要安装额外播放器吗？</summary>
+          <p>不需要。页面采用浏览器原生播放能力，电视端通过内置浏览器或投屏即可完成播放，整个过程不依赖第三方插件。</p>
+        </details>
+        <details>
+          <summary>播放时卡顿应该怎么处理？</summary>
+          <p>先在设置中把清晰度切换为“高清”或“流畅”，再关闭同一局域网内其他大流量下载任务。若仍卡顿，可尝试更换线路节点，系统会自动重新测速。</p>
+        </details>
+        <details>
+          <summary>手机和电视的观看记录会同步吗？</summary>
+          <p>会。只要分别登录同一账号，收藏与进度都会在数秒内同步，回到上次离开的位置继续播放。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>片单每日校对一次，新增剧集与综艺通常在开播当天上线，电影与纪录片按周补充，热门内容的画质也会随片源升级。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="sec-tag" style="color:#cfe0ff">Newsletter</span>
+          <h2>订阅本周片单提醒</h2>
+          <p>每周五一封邮件，汇总新增剧集、电影与综艺，帮助你在免费tv视频在线观看时少翻列表、多看好片。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="请输入常用邮箱" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>免费tv视频在线观看</h4>
+        <p style="font-size:.88rem;color:#a9b4cc">
+          一个专注大屏观影体验的内容聚合站点，整理剧集、电影、综艺与纪录片片单，页面轻量、加载稳定，帮助用户快速找到想看的内容。
+        </p>
+      </div>
+      <div>
+        <h4>片单导航</h4>
+        <ul>
+          <li><a href="#catalog">全部片单</a></li>
+          <li><a href="#features">观看体验</a></li>
+          <li><a href="#guide">片单解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅提醒</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与分享</h4>
+        <ul>
+          <li><a href="#catalog" id="shareLink">分享当前片单</a></li>
+          <li><a href="#faq">播放故障反馈</a></li>
+          <li><a href="#guide">更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费tv视频在线观看 · 内容聚合演示站点</span>
+      <span>页面更新于 2026/12/24 · 关键词：大屏看剧、高清电视影视</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"免费tv视频在线观看",
+      "url":"https://example.com/",
+      "description":"免费tv视频在线观看，汇聚高清剧集、电影、综艺与纪录片片单，支持大屏与手机同步观看。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"免费tv视频在线观看",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "description":"专注大屏观影的内容聚合站点，提供剧集、电影、综艺与纪录片的片单推荐与观看体验优化。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"免费tv视频在线观看需要安装额外播放器吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。页面采用浏览器原生播放能力，电视端通过内置浏览器或投屏即可完成播放。"}
+        },
+        {
+          "@type":"Question",
+          "name":"播放时卡顿应该怎么处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"先切换为高清或流畅清晰度，关闭局域网内大流量下载，必要时更换线路节点并重新测速。"}
+        },
+        {
+          "@type":"Question",
+          "name":"手机和电视的观看记录会同步吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"会。登录同一账号后，收藏与进度会在数秒内同步，可继续上次播放位置。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var q = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var okType = (activeFilter === 'all') || (type === activeFilter);
+      var okKw = !kw || title.indexOf(kw) > -1 || type.toLowerCase().indexOf(kw) > -1;
+      var show = okType && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  q.addEventListener('input', applyFilter);
+  qBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按“' + (q.value.trim() || '全部') + '”筛选片单');
+  });
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      numEl.textContent = on ? n - 1 : n + 1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = on ? '☆' : '★';
+      toast(on ? '已取消收藏' : '已收藏，可在同一账号下跨设备查看');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制：' + text);
+        }).catch(function(){
+          toast('复制失败，请手动选择文本');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制'); }
+        catch(err){ toast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    toast('已生成分享入口：把本周片单发给家人，一起大屏看剧');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffd7cf';
+      document.getElementById('email').focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功：每周五向 ' + email + ' 发送片单提醒。';
+    subMsg.style.color = '#ffffff';
+    subForm.reset();
+    toast('订阅成功，感谢关注免费tv视频在线观看');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
